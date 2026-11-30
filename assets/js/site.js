@@ -6,7 +6,7 @@
 // "https://apps.apple.com/app/id0000000000", and every button on every page links there. While it is empty the
 // buttons point to the download section of the landing page (set it before the site is shared).
 // ---------------------------------------------------------------------------------------------------------------
-const APP_STORE_URL = "";
+const APP_STORE_URL = "https://apps.apple.com/app/id6839061522";
 
 (function () {
   "use strict";

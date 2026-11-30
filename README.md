@@ -20,8 +20,9 @@ Every download button is Apple's official "Download on the App Store" badge (`as
 the black badge from Apple's marketing resources), used unmodified: no recolouring or effects, at least 40 px
 tall (40 px in the nav, 52 px elsewhere) and with clear space of a quarter of its height around it. The URL lives
 in one place: `APP_STORE_URL` at the top of `assets/js/site.js`. Set it to the listing's full
-`https://apps.apple.com/...` URL and every badge on every page links there. While it is empty (the current
-value) the badges point to the landing page's download section.
+`https://apps.apple.com/...` URL and every badge on every page links there. While it is empty the badges point
+to the landing page's download section. Since 2026-11-30 it is the live listing, `https://apps.apple.com/app/id6839061522`
+(Vanylla 1.0 went on sale on 2026-11-29); the storefront-free form sends each visitor to their own country's store.
 
 ## Pages
 
