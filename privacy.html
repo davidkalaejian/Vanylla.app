@@ -69,7 +69,7 @@
         <h1 class="display" id="page-title">Privacy Policy</h1>
         <p class="lede">How Vanylla handles your information.</p>
         <dl class="doc-meta">
-          <div><dt>Effective date</dt><dd><time datetime="2026-11-25">25 November 2026</time></dd></div>
+          <div><dt>Effective date</dt><dd><time datetime="2026-12-18">18 December 2026</time></dd></div>
           <div><dt>Developer</dt><dd>Vanylla</dd></div>
           <div><dt>Contact</dt><dd>the support form at <a href="https://tally.so/r/o92qGb">https://tally.so/r/o92qGb</a>, or <a href="mailto:vanylla.app@gmail.com">vanylla.app@gmail.com</a></dd></div>
           <div><dt>This policy</dt><dd><a href="https://davidkalaejian.github.io/Vanylla.app/privacy.html">https://davidkalaejian.github.io/<wbr>Vanylla.app/<wbr>privacy.html</a></dd></div>
@@ -83,11 +83,12 @@
           <ul>
             <li>The photos and videos you import, with their audio and their metadata, which can include when and where they were taken and the camera that took them.</li>
             <li>Your edits and their history, favourites, Recipes and how often you use them, collages, and export settings.</li>
-            <li>Files Vanylla makes from your media to show and edit it quickly: thumbnails, video posters and scrub frames, previews, depth maps, masks and Repair results.</li>
+            <li>Files Vanylla makes from your media to show and edit it quickly: thumbnails, video posters and scrub frames, previews, depth maps, masks, Retouch’s face and skin analysis, and Heal results.</li>
             <li>Your Vanylla settings, and the answer Apple’s StoreKit last gave about your Pro unlock.</li>
             <li>Records of Vanylla’s own problems: the most recent crash and hang reports iOS gives the app, and the most recent times a preview or an export failed (see “Diagnostics”).</li>
           </ul>
           <p>Editing, including any analysis of your photos, happens on your device. For Focus on a photo that has no depth information from the camera, Vanylla includes one machine-learning model, Distill-Any-Depth Small (built on Depth Anything V2 Small, and converted for Apple’s Core ML by Vanylla). Apple’s Core ML runs it on your device to estimate the photo’s depth, and Apple’s Vision framework, also on your device, looks for people in the photo. The photo, the depth map and any person mask stay in Vanylla’s private storage. Vanylla downloads no models and sends nothing anywhere to do this.</p>
+          <p>For Retouch (Smooth, Matte, Tan, Lips and Nose), Apple’s Vision framework on your device finds the faces in the photo and the points around their eyes, nose and lips, and finds the people in it. From these, and from the skin mask your camera saved with the photo if it saved one, Vanylla makes a mask of the skin. Vanylla keeps, in one file with the photo’s other made-again files, each face’s position and its lip and nose points and skin color, and the skin mask. The file is used only to draw your edit, is left out of your device’s backups, and is deleted with the photo or by Free up space. Vanylla does not recognize who anyone is, and nothing is sent anywhere.</p>
           <h2 id="photos-access">Photos access</h2>
           <p>When you import from Photos, Vanylla first explains why it asks, then iOS asks you for access to your photo library. You may allow full access, allow access to only the photos and videos you pick (limited access), or decline. With full access you browse your library in Apple’s photo picker; with limited access Vanylla sees only the items you shared with it, and you can change that selection at any time. Vanylla copies the items you choose into its private library.</p>
           <p>If you prefer not to give access, “Choose photos one at a time” opens Apple’s photo picker, which gives Vanylla only the items you select and needs no permission.</p>
